@@ -1,4 +1,4 @@
-package designpatterns.strategydesignpatttern;
+package DesignPatterns.BehavioralDesignPattern.strategydesignpatttern;
 /*
 🔍 Structure
 Robot → abstract class

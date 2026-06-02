@@ -1,4 +1,4 @@
-package designpatterns.strategydesignpatttern.fullycomposition;
+package DesignPatterns.BehavioralDesignPattern.strategydesignpatttern.fullycomposition;
 
 //In this code, we will use fully composition over inheritance.
 /*

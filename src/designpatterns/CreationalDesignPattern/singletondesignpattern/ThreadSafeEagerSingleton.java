@@ -1,4 +1,4 @@
-package designpatterns.singletondesignpattern;
+package DesignPatterns.CreationalDesignPattern.singletondesignpattern;
 
 /*
 Your Code — Eager Initialization

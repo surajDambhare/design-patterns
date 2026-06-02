@@ -1,4 +1,4 @@
-package designpatterns.singletondesignpattern;
+package DesignPatterns.CreationalDesignPattern.singletondesignpattern;
 
 
 //If we have multithreading supported application then this code will break

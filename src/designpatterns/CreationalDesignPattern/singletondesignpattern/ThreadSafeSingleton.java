@@ -1,4 +1,4 @@
-package designpatterns.singletondesignpattern;
+package DesignPatterns.CreationalDesignPattern.singletondesignpattern;
 
 /*
 The entire method body is synchronized on the class.

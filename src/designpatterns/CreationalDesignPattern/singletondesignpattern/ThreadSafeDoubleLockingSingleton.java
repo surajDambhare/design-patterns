@@ -1,4 +1,4 @@
-package designpatterns.singletondesignpattern;
+package DesignPatterns.CreationalDesignPattern.singletondesignpattern;
 
 public class ThreadSafeDoubleLockingSingleton {
     private static ThreadSafeDoubleLockingSingleton instance = null;
